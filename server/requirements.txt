@@ -29,7 +29,7 @@ pydantic-settings==2.10.1
 pydantic_core==2.33.2
 Pygments==2.19.2
 pytest==8.4.1
-python-dotenv==1.1.1
+python-dotenv==1.2.2
 PyYAML==6.0.2
 regex==2024.11.6
 requests==2.32.4
